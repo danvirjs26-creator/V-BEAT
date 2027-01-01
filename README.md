@@ -56,6 +56,3 @@ The Radhimaa preset advances lyrics by 0.85 seconds. Increase RADHIMAA_LEAD if t
 - **Still bars** — check the default Windows output and restart the script after switching speakers.
 - **Blank display** — check power, SDA/SCK and the display address.
 
-## Demo video
-
-Recording coming soon. The demo will show a track change, live bars, hand interaction and both button controls.
