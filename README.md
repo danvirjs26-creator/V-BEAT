@@ -18,7 +18,7 @@ The Windows script reads Spotify's media session and analyzes the default playba
 
 Use an ESP32 DevKit V1, a 128×64 SSD1306 I²C OLED (0x3C), an HW-201 IR sensor, two momentary buttons, a breadboard, jumpers and a USB data cable. Disconnect USB before wiring.
 
-![V-BEAT pin connections](docs/wiring.png)
+Wiring is Above
 
 | Part | Connections on the ESP32 |
 |---|---|
