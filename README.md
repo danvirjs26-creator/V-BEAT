@@ -1,4 +1,4 @@
-# V-BEAT 2.1
+# V-BEAT 
 
 A desktop Spotify display and controller for a Windows PC, built by **Danvir JS**. Two pixel characters dance to the sound coming through your speakers. Wave a hand over the IR sensor for a hug.
 
